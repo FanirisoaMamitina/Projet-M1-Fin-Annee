@@ -1,0 +1,1 @@
+export type { CVItem, CVListItem, CVAiSection, CVAiSkills, CVAiCareer, CVAiCareerItem } from '@/types/api'
