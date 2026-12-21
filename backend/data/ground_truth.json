@@ -1,0 +1,1403 @@
+{
+  "version": 3,
+  "description": "Vérité terrain manuelle des 40 CV fictifs de démonstration, transcrite depuis les PDF avec preuves littérales; association par filename, sans cv_id.",
+  "limitations": "Les 30 CV d’origine sont conservés et dix CV fictifs hétérogènes supplémentaires sont annotés indépendamment de l’extracteur. Les compétences hors dictionnaire et abréviations sont gardées explicitement; aucune étiquette n’est générée depuis la sortie du modèle.",
+  "records": [
+    {
+      "candidate": "Andry Rakotoarisoa",
+      "filename": "CV_01_Andry_Rakotoarisoa_D_veloppeur_Web_Full_Stack_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "TypeScript",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "PostgreSQL",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "React",
+          "name": "React"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Institut Supérieur de Technologie d’Antananarivo",
+          "institution": "Institut Supérieur de Technologie d’Antananarivo"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "Le CV affiche « DÉVELOPPEUR WEB FULL STACK JUNIOR » sous la rubrique « Expérience », sans organisme, dates ni description. Je ne l’ai pas retenu comme expérience réalisée car le profil indique « recherchant une première expérience professionnelle », ce qui laisse penser qu’il s’agit possiblement d’un intitulé visé plutôt que d’un poste effectivement occupé."
+    },
+    {
+      "candidate": "Mialy Ramanantsoa",
+      "filename": "CV_02_Mialy_Ramanantsoa_D_veloppeur_Web_Full_Stack_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "TypeScript",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "PostgreSQL",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "React",
+          "name": "React"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique, parcours développement",
+          "evidence": "Licence en informatique, parcours développement — École Supérieure des Technologies de l’Information",
+          "institution": "École Supérieure des Technologies de l’Information"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique Expérience contient uniquement DÉVELOPPEUR WEB FULL STACK JUNIOR, sans organisme ni détail, tandis que le profil indique recherchant une première expérience professionnelle. Le CV ne permet pas de déterminer si ce rôle est une expérience déjà réalisée ou un intitulé visé; il n’est donc pas retenu comme expérience."
+    },
+    {
+      "candidate": "Hery Randriamampionona",
+      "filename": "CV_03_Hery_Randriamampionona_D_veloppeur_Web_Full_Stack_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "TypeScript",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "PostgreSQL",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "React",
+          "name": "React"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en développement logiciel",
+          "evidence": "Licence professionnelle en développement logiciel — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "Sous la rubrique « Expérience », le CV affiche uniquement « DÉVELOPPEUR WEB FULL STACK JUNIOR », sans organisme ni description d’un poste, stage ou projet réalisé. Le profil indique que la personne recherche une première expérience professionnelle ; cette mention seule ne permet donc pas de conclure à une expérience effectivement acquise."
+    },
+    {
+      "candidate": "Fara Rasoanaivo",
+      "filename": "CV_04_Fara_Rasoanaivo_D_veloppeur_Java_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Java",
+          "name": "Java"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "PostgreSQL",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur Polytechnique de Madagascar",
+          "institution": "Institut Supérieur Polytechnique de Madagascar"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique « Expérience » ne contient que « DÉVELOPPEUR JAVA JUNIOR », sans organisme ni détails. Le profil précise « recherchant une première expérience professionnelle » ; le CV ne permet donc pas de confirmer si ce titre décrit une expérience réalisée ou une cible. Règle retenue lors de la consolidation : exclu des expériences, comme les CV 01–03 et 19–21, car un intitulé sans poste décrit et un profil en recherche de première expérience ne prouvent pas un emploi exercé."
+    },
+    {
+      "candidate": "Tiana Andrianjafy",
+      "filename": "CV_05_Tiana_Andrianjafy_D_veloppeur_Java_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Java",
+          "name": "Java"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "PostgreSQL",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Université de Fianarantsoa",
+          "institution": "Université de Fianarantsoa"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "Le poste « DÉVELOPPEUR JAVA JUNIOR » figure sous la rubrique « Expérience », mais le profil indique que le candidat recherche une première expérience professionnelle. Le CV ne précise aucun organisme pour ce poste. Règle retenue lors de la consolidation : exclu des expériences, comme les CV 01–03 et 19–21, car un intitulé sans poste décrit et un profil en recherche de première expérience ne prouvent pas un emploi exercé."
+    },
+    {
+      "candidate": "Nantenaina Rajaonarivelo",
+      "filename": "CV_06_Nantenaina_Rajaonarivelo_D_veloppeur_Java_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Java, SQL, PostgreSQL, Git",
+          "name": "Java"
+        },
+        {
+          "evidence": "Java, SQL, PostgreSQL, Git",
+          "name": "SQL"
+        },
+        {
+          "evidence": "Java, SQL, PostgreSQL, Git",
+          "name": "PostgreSQL"
+        },
+        {
+          "evidence": "Java, SQL, PostgreSQL, Git",
+          "name": "Git"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — École Nationale d’Informatique",
+          "institution": "École Nationale d’Informatique"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "Le rôle « DÉVELOPPEUR JAVA JUNIOR » figure sous la rubrique « Expérience », mais aucun organisme ni détail d’activité n’est indiqué. Le profil précise que le candidat recherche une première expérience professionnelle; le rôle est donc repris comme intitulé présenté dans la rubrique, sans en déduire qu’il s’agit d’un poste effectivement exercé. Règle retenue lors de la consolidation : exclu des expériences, comme les CV 01–03 et 19–21, car un intitulé sans poste décrit et un profil en recherche de première expérience ne prouvent pas un emploi exercé."
+    },
+    {
+      "candidate": "Toky Ravelojaona",
+      "filename": "CV_07_Toky_Ravelojaona_Technicien_Support_Informatique.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Lycée Technique Professionnel / Formation supérieure IT",
+          "institution": "Lycée Technique Professionnel / Formation supérieure IT"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "La formation mentionne « Lycée Technique Professionnel / Formation supérieure IT » avec une barre oblique; le PDF ne permet pas de déterminer si ces termes désignent un seul établissement ou deux éléments distincts. Le projet académique est listé sous « Expérience », mais aucun organisme ni autre détail n’est fourni."
+    },
+    {
+      "candidate": "Voahirana Rakotomalala",
+      "filename": "CV_08_Voahirana_Rakotomalala_Technicien_Support_Informatique.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur de Technologie d’Antananarivo",
+          "institution": "Institut Supérieur de Technologie d’Antananarivo"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "L’expérience est décrite uniquement comme « Projet académique en informatique » : aucun intitulé de poste ni organisme n’est indiqué. Le profil précise que la personne recherche une première expérience professionnelle; cette phrase n’est pas traitée comme une expérience réalisée."
+    },
+    {
+      "candidate": "Feno Raharison",
+      "filename": "CV_09_Feno_Raharison_Technicien_Support_Informatique.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Centre de Formation aux Métiers du Numérique",
+          "institution": "Centre de Formation aux Métiers du Numérique"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le projet académique est indiqué sous la rubrique « Expérience », mais aucun organisme ni autre détail n’est précisé. Le profil indique une recherche de première expérience professionnelle; aucune expérience professionnelle distincte n’est listée."
+    },
+    {
+      "candidate": "Mamy Rakotondrabe",
+      "filename": "CV_10_Mamy_Rakotondrabe_Technicien_R_seaux_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en réseaux et systèmes",
+          "evidence": "Licence en réseaux et systèmes — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le projet académique est indiqué comme expérience, mais aucun organisme ni rôle plus précis n’est fourni. Le profil précise que la personne recherche une première expérience professionnelle; aucune expérience professionnelle distincte n’est listée."
+    },
+    {
+      "candidate": "Hanitra Razanakoto",
+      "filename": "CV_11_Hanitra_Razanakoto_Technicien_R_seaux_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Institut Supérieur Polytechnique de Madagascar",
+          "institution": "Institut Supérieur Polytechnique de Madagascar"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Aucun outil, langage ou protocole n'est explicitement mentionné. L'expérience est uniquement décrite comme « Projet académique en informatique »; aucun rôle distinct ni organisme n'est indiqué."
+    },
+    {
+      "candidate": "Solofo Andriamihaja",
+      "filename": "CV_12_Solofo_Andriamihaja_Technicien_R_seaux_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en systèmes et réseaux",
+          "evidence": "Licence en systèmes et réseaux — École Supérieure des Technologies de l’Information",
+          "institution": "École Supérieure des Technologies de l’Information"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le CV qualifie l’élément d’expérience de « Projet académique en informatique », sans préciser d’organisme; l’organisation reste vide. La licence et l’établissement sont lisibles, mais le CV ne précise pas si le diplôme a été obtenu. Aucun autre outil, langage ou protocole n’est explicitement listé."
+    },
+    {
+      "candidate": "Lova Ranaivo",
+      "filename": "CV_13_Lova_Ranaivo_Assistant_Cybers_curit_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "La rubrique « Formation » ne donne aucun diplôme, titre ou établissement lisible : elle contient seulement le fragment « l’application des règles de protection du système d’information, la sensibilisation des utilisateurs et le suivi des événements de sécurité. Souhaite », donc aucun élément n’est étiqueté comme formation suivie ou certification. Le projet académique est cité comme expérience, sans organisme indiqué ni autre détail permettant d’en préciser le rôle."
+    },
+    {
+      "candidate": "Aina Rasolofoniaina",
+      "filename": "CV_14_Aina_Rasolofoniaina_Assistant_Cybers_curit_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Sous « Formation », le texte visible est « l’application des règles de protection du système d’information, la sensibilisation des utilisateurs et le suivi des événements de sécurité. Souhaite » ; il ne nomme pas de formation, diplôme, certification ni établissement, et sa formulation tronquée ne permet pas de le traiter comme une compétence acquise. Le projet est mentionné comme expérience académique, mais aucun organisme n’est indiqué."
+    },
+    {
+      "candidate": "Tahina Ratsimandresy",
+      "filename": "CV_15_Tahina_Ratsimandresy_Assistant_Cybers_curit_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "La rubrique « Formation » ne présente aucun diplôme, titre ou établissement lisible ; elle contient uniquement le fragment « l’application des règles de protection du système d’information, la sensibilisation des utilisateurs et le suivi des événements de sécurité. Souhaite », qui ne permet pas d’identifier une formation suivie ni des compétences explicitement acquises. L’expérience mentionne un projet académique, sans préciser d’organisme ni de rôle distinct."
+    },
+    {
+      "candidate": "Miora Raveloson",
+      "filename": "CV_16_Miora_Raveloson_Administrateur_Syst_mes_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en systèmes et réseaux",
+          "evidence": "Licence en systèmes et réseaux — Institut Supérieur Polytechnique de Madagascar",
+          "institution": "Institut Supérieur Polytechnique de Madagascar"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "L’expérience est mentionnée seulement comme « Projet académique en informatique »; aucun organisme ni autre détail n’est fourni. Le profil indique que le candidat recherche une première expérience professionnelle, sans constituer une expérience supplémentaire."
+    },
+    {
+      "candidate": "Doda Randrianarisoa",
+      "filename": "CV_17_Doda_Randrianarisoa_Administrateur_Syst_mes_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Université de Fianarantsoa",
+          "institution": "Université de Fianarantsoa"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "La rubrique Expérience ne précise ni intitulé de poste distinct ni organisme pour le projet académique ; l’organisme est donc laissé vide. Le profil indique que la personne recherche une première expérience professionnelle, ce qui n’est pas une expérience réalisée."
+    },
+    {
+      "candidate": "Fanja Raharimalala",
+      "filename": "CV_18_Fanja_Raharimalala_Administrateur_Syst_mes_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur de Technologie d’Antananarivo",
+          "institution": "Institut Supérieur de Technologie d’Antananarivo"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "L’expérience est mentionnée uniquement comme « Projet académique en informatique » ; aucun organisme n’est indiqué. Le profil précise que le candidat recherche une première expérience professionnelle, donc aucun emploi ou stage professionnel supplémentaire n’est inféré."
+    },
+    {
+      "candidate": "Nirina Andriatsitohaina",
+      "filename": "CV_19_Nirina_Andriatsitohaina_D_veloppeur_Mobile_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "React"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "Git"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — École Supérieure des Technologies de l’Information",
+          "institution": "École Supérieure des Technologies de l’Information"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "« DÉVELOPPEUR MOBILE JUNIOR » figure sous la rubrique « Expérience », mais le profil précise que la personne recherche une première expérience professionnelle. Le CV ne décrit donc pas clairement un rôle réellement exercé; aucun élément n’a été ajouté aux expériences."
+    },
+    {
+      "candidate": "Rija Rakotovao",
+      "filename": "CV_20_Rija_Rakotovao_D_veloppeur_Mobile_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "React"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "Git"
+        },
+        {
+          "evidence": "JavaScript, TypeScript, React, Git, API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en développement logiciel",
+          "evidence": "Licence professionnelle en développement logiciel — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "Sous la rubrique « Expérience », le CV affiche « DÉVELOPPEUR MOBILE JUNIOR », mais le profil précise que la personne recherche une première expérience professionnelle. Faute d’employeur, de dates ou de description d’un poste effectivement occupé, ce titre seul n’est pas retenu comme expérience réalisée."
+    },
+    {
+      "candidate": "Soa Ramiandrisoa",
+      "filename": "CV_21_Soa_Ramiandrisoa_D_veloppeur_Mobile_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "JavaScript",
+          "name": "JavaScript"
+        },
+        {
+          "evidence": "TypeScript",
+          "name": "TypeScript"
+        },
+        {
+          "evidence": "React",
+          "name": "React"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "API REST",
+          "name": "API REST"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur Polytechnique de Madagascar",
+          "institution": "Institut Supérieur Polytechnique de Madagascar"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique « Expérience » est suivie de « DÉVELOPPEUR MOBILE JUNIOR », sans organisme ni détails. Le profil indique toutefois « recherchant une première expérience professionnelle » ; le CV ne permet donc pas de confirmer que ce titre décrit une expérience réellement exercée, et il n'est pas retenu comme expérience."
+    },
+    {
+      "candidate": "Manda Rafalimanana",
+      "filename": "CV_22_Manda_Rafalimanana_Analyste_de_Donn_es_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Python",
+          "name": "Python"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "Pandas",
+          "name": "Pandas"
+        },
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique et gestion",
+          "evidence": "Licence en informatique et gestion — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le CV mentionne un « Projet académique en informatique » sous la rubrique Expérience sans préciser de rôle distinct, d’organisme ni de détails. Le profil indique rechercher une première expérience professionnelle."
+    },
+    {
+      "candidate": "Elina Rakotoniaina",
+      "filename": "CV_23_Elina_Rakotoniaina_Analyste_de_Donn_es_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Python",
+          "name": "Python"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "Pandas",
+          "name": "Pandas"
+        },
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — École Supérieure des Technologies de l’Information",
+          "institution": "École Supérieure des Technologies de l’Information"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le projet est explicitement placé sous « Expérience », mais décrit comme académique; le CV ne précise aucun organisme ni rôle distinct. Le profil indique que la personne recherche une première expérience professionnelle."
+    },
+    {
+      "candidate": "Hasina Ravelomanantsoa",
+      "filename": "CV_24_Hasina_Ravelomanantsoa_Analyste_de_Donn_es_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Python",
+          "name": "Python"
+        },
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        },
+        {
+          "evidence": "Pandas",
+          "name": "Pandas"
+        },
+        {
+          "evidence": "communication",
+          "name": "communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Université de Fianarantsoa",
+          "institution": "Université de Fianarantsoa"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Aucun organisme n'est nommé pour le projet académique. Le profil indique que la personne recherche une première expérience professionnelle, mais le projet est explicitement listé sous la rubrique « Expérience » ; il est donc repris comme expérience sans inférer d'employeur."
+    },
+    {
+      "candidate": "Kanto Ramanandraibe",
+      "filename": "CV_25_Kanto_Ramanandraibe_Assistant_DevOps_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Docker",
+          "name": "Docker"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur de Technologie d’Antananarivo",
+          "institution": "Institut Supérieur de Technologie d’Antananarivo"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique « Expérience » ne décrit pas une expérience effectivement réalisée : elle indique une recherche d’emploi, présente un intérêt pour le poste d’assistant devops junior et se termine par la phrase incomplète « Accompagner les développeurs et ». Aucun organisme ni rôle professionnel/stage/projet réalisé n’est fourni."
+    },
+    {
+      "candidate": "Malala Rajaobelina",
+      "filename": "CV_26_Malala_Rajaobelina_Assistant_DevOps_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Docker",
+          "name": "Docker"
+        },
+        {
+          "evidence": "Git",
+          "name": "Git"
+        },
+        {
+          "evidence": "Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en systèmes et réseaux",
+          "evidence": "Licence en systèmes et réseaux — École Nationale d'Informatique",
+          "institution": "École Nationale d'Informatique"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique « Expérience » ne présente aucun poste, stage, projet ou organisme clairement réalisé. « intéressé(e) par le poste de assistant devops junior » décrit un poste visé, et « Accompagner les développeurs et » est une phrase incomplète sans rôle ni contexte; ces éléments ne sont donc pas labellisés comme expérience."
+    },
+    {
+      "candidate": "Fidy Ratsimbazafy",
+      "filename": "CV_27_Fidy_Ratsimbazafy_Assistant_DevOps_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "Docker, Git, Linux",
+          "name": "Docker"
+        },
+        {
+          "evidence": "Docker, Git, Linux",
+          "name": "Git"
+        },
+        {
+          "evidence": "Docker, Git, Linux",
+          "name": "Linux"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [],
+      "annotation_notes": "La rubrique « Expérience » ne présente aucun poste, stage ou projet clairement exercé. Le texte indique seulement un intérêt pour le poste d’assistant devops junior et se termine par le fragment « Accompagner les développeurs et »; il ne permet pas d’établir une expérience réalisée. Le profil précise une recherche de première expérience professionnelle."
+    },
+    {
+      "candidate": "Bodo Rasoamaromaka",
+      "filename": "CV_28_Bodo_Rasoamaromaka_Testeur_Logiciel_QA_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — Institut Supérieur Polytechnique de Madagascar",
+          "institution": "Institut Supérieur Polytechnique de Madagascar"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le projet académique est mentionné sous « Expérience », mais aucun rôle distinct ni organisme n’est précisé; l’organisme est donc laissé vide. Le profil indique que la personne recherche une première expérience professionnelle (« recherchant une première expérience professionnelle »)."
+    },
+    {
+      "candidate": "Mickael Andrianasolo",
+      "filename": "CV_29_Mickael_Andrianasolo_Testeur_Logiciel_QA_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence professionnelle en informatique",
+          "evidence": "Licence professionnelle en informatique — Université d’Antananarivo",
+          "institution": "Université d’Antananarivo"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "Le CV mentionne un « Projet académique en informatique » dans la rubrique Expérience, sans préciser d’organisme; le champ organization reste donc vide. Le profil indique qu’il recherche une première expérience professionnelle, sans décrire d’autre emploi ou stage."
+    },
+    {
+      "candidate": "Voary Rafidison",
+      "filename": "CV_30_Voary_Rafidison_Testeur_Logiciel_QA_Junior.pdf",
+      "skills": [
+        {
+          "evidence": "SQL",
+          "name": "SQL"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "evidence": "Licence en informatique — École Supérieure des Technologies de l’Information",
+          "institution": "École Supérieure des Technologies de l’Information"
+        }
+      ],
+      "experiences": [
+        {
+          "evidence": "Projet académique en informatique",
+          "organization": "",
+          "position": "Projet académique en informatique"
+        }
+      ],
+      "annotation_notes": "L’unique expérience est libellée « Projet académique en informatique » et ne précise aucun organisme; l’organisation est donc laissée vide."
+    },
+    {
+      "candidate": "Alex Exemple",
+      "filename": "CV_31_Alex_Exemple_QA_Automation.pdf",
+      "skills": [
+        {
+          "name": "QA workflows",
+          "evidence": "QA workflows"
+        },
+        {
+          "name": "Selenium",
+          "evidence": "Selenium"
+        },
+        {
+          "name": "Postman",
+          "evidence": "Postman"
+        },
+        {
+          "name": "SQL",
+          "evidence": "SQL"
+        },
+        {
+          "name": "Git",
+          "evidence": "Git"
+        },
+        {
+          "name": "test cases",
+          "evidence": "test cases"
+        },
+        {
+          "name": "report defects",
+          "evidence": "report defects"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Diploma in Software Quality",
+          "institution": "Institut Numérique Démo",
+          "year": "2023",
+          "evidence": "Diploma in Software Quality — Institut Numérique Démo, 2023"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "QA Automation Assistant",
+          "organization": "Studio Pixel Démo",
+          "period": "2023–2024",
+          "description": "Created browser smoke checks and API regression cases; maintained release notes.",
+          "evidence": "2023–2024 | QA Automation Assistant — Studio Pixel Démo\nCreated browser smoke checks and API regression cases; maintained release notes."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle du PDF; compétences, diplôme, établissement, année, poste, organisme, période et description relevés sur le document, sans utiliser les sorties de l’extracteur."
+    },
+    {
+      "candidate": "Sam Rakoto Démo",
+      "filename": "CV_32_Sam_Rakoto_Reseaux.pdf",
+      "skills": [
+        {
+          "name": "Wireshark",
+          "evidence": "Wireshark"
+        },
+        {
+          "name": "TCP/IP",
+          "evidence": "TCP/IP"
+        },
+        {
+          "name": "Linux",
+          "evidence": "Linux"
+        },
+        {
+          "name": "pare-feu",
+          "evidence": "pare-feu"
+        },
+        {
+          "name": "Postgres",
+          "evidence": "Postgres"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence Réseaux et Sécurité",
+          "institution": "École Tech Démo",
+          "year": "2022",
+          "evidence": "Licence Réseaux et Sécurité — École Tech Démo — 2022"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Technicien réseau junior",
+          "organization": "Réseau Fictif Lab",
+          "period": "2022–2024",
+          "description": "Surveillé des captures de paquets, documenté les incidents et appliqué les règles de pare-feu.",
+          "evidence": "2022–2024 | Technicien réseau junior — Réseau Fictif Lab\nSurveillé des captures de paquets, documenté les incidents et appliqué les règles de pare-feu."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle des termes réellement cités dans le paragraphe de compétences; la formation sous « Parcours » est classée comme diplôme et la période/organisme sont cités dans le PDF."
+    },
+    {
+      "candidate": "Charlie Démo",
+      "filename": "CV_33_Charlie_Demo_Design_Web.pdf",
+      "skills": [
+        {
+          "name": "Figma",
+          "evidence": "Figma"
+        },
+        {
+          "name": "Tailwind CSS",
+          "evidence": "Tailwind CSS"
+        },
+        {
+          "name": "React",
+          "evidence": "React"
+        },
+        {
+          "name": "TypeScript",
+          "evidence": "TypeScript"
+        },
+        {
+          "name": "Git",
+          "evidence": "Git"
+        },
+        {
+          "name": "design systems",
+          "evidence": "design systems"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor en design numérique",
+          "institution": "Académie Créative Démo",
+          "year": "2024",
+          "evidence": "Bachelor en design numérique — Académie Créative Démo, 2024"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Intégratrice UI",
+          "organization": "Atelier Interface Fictif",
+          "period": "2024–2025",
+          "description": "Prototypage d'écrans, intégration de pages responsives et revue d'accessibilité.",
+          "evidence": "2024–2025 | Intégratrice UI — Atelier Interface Fictif\nPrototypage d'écrans, intégration de pages responsives et revue d'accessibilité."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle de la ligne d’outillage, de la formation et de l’expérience du PDF; les identités et structures sont fictives."
+    },
+    {
+      "candidate": "Riley Test",
+      "filename": "CV_34_Riley_Test_Mobile_Kotlin.pdf",
+      "skills": [
+        {
+          "name": "Kotlin",
+          "evidence": "Kotlin"
+        },
+        {
+          "name": "Android Studio",
+          "evidence": "Android Studio"
+        },
+        {
+          "name": "Jetpack Compose",
+          "evidence": "Jetpack Compose"
+        },
+        {
+          "name": "SQLite",
+          "evidence": "SQLite"
+        },
+        {
+          "name": "Git",
+          "evidence": "Git"
+        },
+        {
+          "name": "développement d'interfaces mobiles",
+          "evidence": "développement d'interfaces mobiles"
+        },
+        {
+          "name": "tests sur émulateur",
+          "evidence": "tests sur émulateur"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Certificat de développement Android",
+          "institution": "Campus Mobile Démo",
+          "year": "2023",
+          "evidence": "Certificat de développement Android — Campus Mobile Démo — 2023"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Développeur Android",
+          "organization": "Projet Mobile Fictif",
+          "period": "2023–2024",
+          "description": "Application de démonstration pour suivi de tâches, avec stockage local et tests manuels.",
+          "evidence": "2023–2024 | Développeur Android — Projet Mobile Fictif\nApplication de démonstration pour suivi de tâches, avec stockage local et tests manuels."
+        }
+      ],
+      "target_title": "Développeur mobile junior",
+      "annotation_notes": "Annotation manuelle; le projet est retenu comme expérience car il possède une période et un organisme fictif explicites. Le poste recherché est séparé dans target_title."
+    },
+    {
+      "candidate": "Jules Exemple",
+      "filename": "CV_35_Jules_Exemple_TestLogiciel.pdf",
+      "skills": [
+        {
+          "name": "Selenium",
+          "evidence": "Selenium"
+        },
+        {
+          "name": "Playwright",
+          "evidence": "Playwright"
+        },
+        {
+          "name": "Postman",
+          "evidence": "Postman"
+        },
+        {
+          "name": "Jira",
+          "evidence": "Jira"
+        },
+        {
+          "name": "SQL",
+          "evidence": "SQL"
+        },
+        {
+          "name": "test plans",
+          "evidence": "test plans"
+        },
+        {
+          "name": "bug reports",
+          "evidence": "bug reports"
+        },
+        {
+          "name": "API checks",
+          "evidence": "API checks"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence en informatique",
+          "institution": "Université Fictive des Technologies",
+          "year": "2021",
+          "evidence": "Licence en informatique — Université Fictive des Technologies, 2021"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Testeur logiciel",
+          "organization": "Qualité Logicielle Démo",
+          "period": "2021–2023",
+          "description": "Exécution de tests exploratoires, suivi des anomalies et validation de correctifs.",
+          "evidence": "2021–2023 | Testeur logiciel — Qualité Logicielle Démo; Exécution de tests exploratoires, suivi des anomalies et validation de correctifs."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle de la phrase de compétences qui mêle outils et activités QA ainsi que des rubriques formation/expérience explicitement datées."
+    },
+    {
+      "candidate": "Morgan Example",
+      "filename": "CV_36_Morgan_Example_Data_English.pdf",
+      "skills": [
+        {
+          "name": "Python",
+          "evidence": "Python"
+        },
+        {
+          "name": "Pandas",
+          "evidence": "Pandas"
+        },
+        {
+          "name": "SQL",
+          "evidence": "SQL"
+        },
+        {
+          "name": "Jupyter",
+          "evidence": "Jupyter"
+        },
+        {
+          "name": "Looker Studio",
+          "evidence": "Looker Studio"
+        },
+        {
+          "name": "clear written communication",
+          "evidence": "clear written communication"
+        }
+      ],
+      "education": [
+        {
+          "degree": "BSc in Information Systems",
+          "institution": "Demo State Institute",
+          "year": "2022",
+          "evidence": "BSc in Information Systems — Demo State Institute, 2022"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Junior Data Analyst",
+          "organization": "Mock Metrics Studio",
+          "period": "2022–2024",
+          "description": "Prepared reports, validated source data and documented repeatable analysis steps.",
+          "evidence": "2022–2024 | Junior Data Analyst — Mock Metrics Studio\nPrepared reports, validated source data and documented repeatable analysis steps."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Annotation manuelle du CV anglais; les outils, l’expérience, l’établissement et les dates sont copiés directement du document."
+    },
+    {
+      "candidate": "Taylor Démo",
+      "filename": "CV_37_Taylor_Demo_Deux_Colonnes.pdf",
+      "skills": [
+        {
+          "name": "JavaScript",
+          "evidence": "JavaScript"
+        },
+        {
+          "name": "Vue.js",
+          "evidence": "Vue.js"
+        },
+        {
+          "name": "Node.js",
+          "evidence": "Node.js"
+        },
+        {
+          "name": "CSS Grid",
+          "evidence": "CSS Grid"
+        },
+        {
+          "name": "Cypress",
+          "evidence": "Cypress"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Licence pro développement web",
+          "institution": "École Web Démo",
+          "year": "2023",
+          "evidence": "Licence pro développement web — École Web Démo, 2023"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Développeur front-end",
+          "organization": "Studio Web Fictif",
+          "period": "2023–2025",
+          "description": "Développé des écrans accessibles et des tests de composants; participé aux revues de code.",
+          "evidence": "2023–2025 | Développeur front-end — Studio Web Fictif\nDéveloppé des écrans accessibles et des tests de composants; participé aux revues de code."
+        },
+        {
+          "position": "Portfolio d'interface",
+          "organization": "Projet Démo",
+          "period": "2022–2023",
+          "description": "Création d'un catalogue de composants adaptatifs.",
+          "evidence": "2022–2023 | Portfolio d'interface — Projet Démo\nCréation d'un catalogue de composants adaptatifs."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Lecture manuelle du PDF à deux colonnes; les deux éléments du parcours comprennent chacun dates, rôle/projet et organisme déclaré dans le PDF."
+    },
+    {
+      "candidate": "Chris Exemple",
+      "filename": "CV_38_Chris_Exemple_DevOps.pdf",
+      "skills": [
+        {
+          "name": "Docker",
+          "evidence": "Docker"
+        },
+        {
+          "name": "Docker Compose",
+          "evidence": "Docker Compose"
+        },
+        {
+          "name": "Linux",
+          "evidence": "Linux"
+        },
+        {
+          "name": "Kubernetes",
+          "evidence": "k8s (Kubernetes)"
+        },
+        {
+          "name": "k8s",
+          "evidence": "k8s"
+        },
+        {
+          "name": "Bash",
+          "evidence": "Bash"
+        },
+        {
+          "name": "Git",
+          "evidence": "Git"
+        },
+        {
+          "name": "Prometheus",
+          "evidence": "Prometheus"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Master professionnel systèmes cloud",
+          "institution": "Institut Démo du Numérique",
+          "year": "2020",
+          "evidence": "Master professionnel systèmes cloud — Institut Démo du Numérique, 2020"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Assistant DevOps",
+          "organization": "Cloud Atelier Démo",
+          "period": "2020–2022",
+          "description": "Containerized internal test services with Docker Compose; documented CI jobs and Linux operations.",
+          "evidence": "2020–2022 | Assistant DevOps — Cloud Atelier Démo\nContainerized internal test services with Docker Compose; documented CI jobs and Linux operations."
+        },
+        {
+          "position": "Ingénieur plateforme junior",
+          "organization": "Infrastructure Fictive",
+          "period": "2022–2024",
+          "description": "Maintained Kubernetes manifests, reviewed deployments and improved monitoring runbooks.",
+          "evidence": "2022–2024 | Ingénieur plateforme junior — Infrastructure Fictive\nMaintained Kubernetes manifests, reviewed deployments and improved monitoring runbooks."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle de la rubrique Compétences : l’abréviation k8s et son expansion Kubernetes apparaissent toutes deux; elles sont annotées séparément comme mentions littérales pour mesurer la couverture des abréviations."
+    },
+    {
+      "candidate": "Camille Démo",
+      "filename": "CV_39_Camille_Demo_Produit.pdf",
+      "skills": [
+        {
+          "name": "Miro",
+          "evidence": "Miro"
+        },
+        {
+          "name": "Figma",
+          "evidence": "Figma"
+        },
+        {
+          "name": "Notion",
+          "evidence": "Notion"
+        },
+        {
+          "name": "facilitation",
+          "evidence": "facilitation"
+        },
+        {
+          "name": "analyse fonctionnelle",
+          "evidence": "analyse fonctionnelle"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor gestion de produits numériques",
+          "institution": "Institut Créatif Démo",
+          "year": "2022",
+          "evidence": "Bachelor gestion de produits numériques — Institut Créatif Démo, 2022"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Analyste produit",
+          "organization": "Laboratoire Produit Fictif",
+          "period": "2022–2024",
+          "description": "Rédaction de spécifications, entretiens utilisateurs simulés et coordination des retours d'équipe.",
+          "evidence": "2022–2024 | Analyste produit — Laboratoire Produit Fictif\nRédaction de spécifications, entretiens utilisateurs simulés et coordination des retours d'équipe."
+        }
+      ],
+      "target_title": "",
+      "annotation_notes": "Transcription manuelle des outils et compétences nommés dans le CV ainsi que de son parcours daté."
+    },
+    {
+      "candidate": "Ari Exemple",
+      "filename": "CV_40_Ari_Exemple_Developpement.pdf",
+      "skills": [
+        {
+          "name": "JavaScript",
+          "evidence": "JavaScript, JS"
+        },
+        {
+          "name": "JS",
+          "evidence": "JS"
+        },
+        {
+          "name": "TypeScript",
+          "evidence": "TypeScript"
+        },
+        {
+          "name": "PostgreSQL",
+          "evidence": "PostgreSQL (Postgres)"
+        },
+        {
+          "name": "Postgres",
+          "evidence": "Postgres"
+        },
+        {
+          "name": "REST APIs",
+          "evidence": "REST APIs"
+        },
+        {
+          "name": "Tailwind",
+          "evidence": "Tailwind"
+        }
+      ],
+      "education": [
+        {
+          "degree": "BEng in Software Development",
+          "institution": "Fictional Polytechnic",
+          "year": "2024",
+          "evidence": "BEng in Software Development — Fictional Polytechnic, 2024"
+        }
+      ],
+      "experiences": [
+        {
+          "position": "Web Application Developer",
+          "organization": "Mock Product Lab",
+          "period": "2024–2025",
+          "description": "Implemented responsive forms, integrated a REST service and maintained a Postgres test dataset.",
+          "evidence": "2024–2025 | Web Application Developer — Mock Product Lab\nImplemented responsive forms, integrated a REST service and maintained a Postgres test dataset."
+        }
+      ],
+      "target_title": "Développeur full-stack junior",
+      "annotation_notes": "Annotation manuelle du CV anglais : les abréviations JS et Postgres sont conservées comme mentions distinctes afin de mesurer honnêtement la couverture, sans synonymiser les résultats après coup."
+    }
+  ]
+}

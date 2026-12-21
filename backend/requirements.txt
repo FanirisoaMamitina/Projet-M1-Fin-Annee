@@ -1,0 +1,24 @@
+# Versions strictement épinglées; versions retenues avec wheels Windows CPython 3.12.
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+SQLAlchemy==2.0.41
+alembic==1.16.1
+pydantic==2.11.5
+pydantic-settings==2.9.1
+python-multipart==0.0.20
+python-docx==1.1.2
+pypdf==5.6.0
+reportlab==4.4.1
+httpx==0.28.1
+pytest==8.4.0
+# Pipeline optionnel; les poids ne sont jamais inclus/téléchargés au démarrage.
+spacy==3.8.7
+sentence-transformers==3.3.1
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+numpy==1.26.4
+scikit-learn==1.5.2
+transformers==4.46.3
+tokenizers==0.20.3
+safetensors==0.4.5
+huggingface-hub==0.26.5
